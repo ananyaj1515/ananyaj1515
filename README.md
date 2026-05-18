@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Ananya Jain</h1>
 <h3 align="center">Computer Science student at the National University of Singapore</h3>
 
-- 🔭 I specialise in **Full Stack Development, Computer Graphics and Artificial Intelligence**
+- 🔭 I specialise in **Full Stack Development and Artificial Intelligence**
 
-- 🌱 I’m currently learning **Computer Vision**
+- 🌱 I’m currently learning **.NET and C#**
 
 - 👨‍💻 All of my projects are available at [https://ananyajain.netlify.app](https://ananyajain.netlify.app)
 
